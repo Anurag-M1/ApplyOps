@@ -155,9 +155,4 @@ Distributed under the **AGPLv3 + Commons Clause**. You are free to self-host, mo
 
 ---
 
-<div align="center">
-
-Designed and developed by **[Anurag Singh](https://magnence.com)** at **[Magnence](https://magnence.com)**.
-
-</div>
-
+Designed and developed by **[Anurag Singh](https://github.com/anurag-m1)**.
